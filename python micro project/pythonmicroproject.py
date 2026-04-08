@@ -72,4 +72,4 @@ while True:
         break
     else:
         print("Invalid choice, try again!")
-        print("⚠️ Invalid choice, try again!")
+        print(" Invalid choice, try again!")
